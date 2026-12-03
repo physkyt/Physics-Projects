@@ -1,4 +1,6 @@
-# Project Overview
+# AI Analyzation of Displaced Vertices
+
+## Project Overview
 
 This project automates the isolation of exotic particle trajectories and long-lived displaced decay vertices. This project is directly inspired by the manual visual data-mining workflows presented to citizen scientists on the Zooniverse New Particle Search at CERN (https://zooniverse.org) initiative.
 
@@ -6,9 +8,10 @@ Rather than relying on human visual screening to look for lines crossing away fr
 
 ---
 
-# Results
+## Results
 
-### SECTION 1: DISPLACED VERTEX SIMULATION
+### Section 1: Displaced Vertex Simulation
+
 **Accuracy:** 98.68%
 
 ```text
@@ -25,7 +28,8 @@ weighted avg       0.99      0.99      0.99       152
 
 ![Displaced Vertex Results](displacedvertex.png)
 
-### SECTION 2: MOMENTUM-SPACE SIMULATION
+### Section 2: Momentum-Space Simulation
+
 **Accuracy:** 81.00%
 
 ```text

@@ -1,16 +1,17 @@
-# Project Overview
+# ATLAS Dark Matter Search
+
+## Project Overview
 
 This project utilizes open data from ATLAS and a stochastic simulation to model the search for dark matter (https://opendata.cern.ch/record/atlas-93942). It does this by training a neural-network classifier that distinguishes signal events from Standard Model background. The model uses five kinematic variables—missing transverse energy, dilepton invariant mass, leading- and subleading-lepton transverse momentum, and dilepton angular separation. It includes class-imbalance weighting, hyperparameter optimization, learning-rate decay, ROC/AUC evaluation, and an optimized classification threshold.
 
 ---
 
-# Results
+## Results
 
----
+### Advanced Model Evaluations
 
-# Advanced Model Evaluations
+### Section 1: Random Forest
 
-### SECTION 1: RANDOM FOREST
 **ROC AUC:** 0.9969
 
 ```text
@@ -23,32 +24,42 @@ This project utilizes open data from ATLAS and a stochastic simulation to model 
    macro avg       0.97      0.97      0.97      5600
 weighted avg       0.97      0.97      0.97      5600
 ```
-![randomforest](randomforest.png)---
 
-### SECTION 2: MONTE CARLO XGBOOST
+![randomforest](randomforest.png)
+
+---
+
+### Section 2: Monte Carlo XGBoost
+
 **Mean ROC AUC:** 0.9972 ± 0.0002
 
-![xgboost](XGBoost.png)---
+![xgboost](XGBoost.png)
 
+---
 
-### SECTION 3: MONTE CARLO ISOLATION FOREST
-* **ROC AUC:** 0.7789
-* **Optimal Threshold:** 0.1860
-* **\(S/sqrt{B}\):** 110.00
+### Section 3: Monte Carlo Isolation Forest
 
-![montecarloanomaly](montecarloanomaly.png)---
+- **ROC AUC:** 0.7789
+- **Optimal Threshold:** 0.1860
+- **$S/\sqrt{B}$:** 110.00
 
+![montecarloanomaly](montecarloanomaly.png)
 
-### SECTION 4: LOCAL ATLAS CSV ISOLATION FOREST
-* **ROC AUC:** 0.6006
-* **Optimal Threshold:** -0.1490
+---
 
-![atlasanomaly](atlasanomaly.png)---
+### Section 4: Local ATLAS CSV Isolation Forest
 
+- **ROC AUC:** 0.6006
+- **Optimal Threshold:** -0.1490
 
-### SECTION 5: LOCAL ATLAS CSV XGBOOST
-* **ROC AUC:** 0.6746
-* **Optimal Threshold:** 0.3868
+![atlasanomaly](atlasanomaly.png)
+
+---
+
+### Section 5: Local ATLAS CSV XGBoost
+
+- **ROC AUC:** 0.6746
+- **Optimal Threshold:** 0.3868
 
 ```text
               precision    recall  f1-score   support
@@ -61,13 +72,15 @@ weighted avg       0.97      0.97      0.97      5600
 weighted avg       0.93      0.67      0.77      2590
 ```
 
-![atlasxgboost](atlasxgboost.png)---
+![atlasxgboost](atlasxgboost.png)
 
+---
 
-### SECTION 6: UNIFIED ATLAS PYTORCH MLP
-* **Validation ROC AUC:** 0.7341
-* **Optimal Threshold:** 0.5185
-* **Best Parameters:** `{'lr': 0.001, 'dropout': 0.2, 'batch_size': 128}`
+### Section 6: Unified ATLAS PyTorch MLP
+
+- **Validation ROC AUC:** 0.7341
+- **Optimal Threshold:** 0.5185
+- **Best Parameters:** `{'lr': 0.001, 'dropout': 0.2, 'batch_size': 128}`
 
 ```text
                       precision    recall  f1-score   support
@@ -80,10 +93,11 @@ All Signals Included       0.31      0.67      0.43      1013
         weighted avg       0.80      0.67      0.71      5621
 ```
 
-![unified](unified.png)---
+![unified](unified.png)
 
+---
 
-## Final Method Comparison
+### Final Method Comparison
 
 | Dataset | Method | Supervision | ROC AUC |
 | :--- | :--- | :--- | :--- |
