@@ -2,7 +2,7 @@
 
 A series of computational physics projects using open-source data, Monte Carlo simulations, and machine learning to perform data analysis and rediscover existing physics.
 
-The projects range from analyses of real experimental data (LIGO, ATLAS, CMS, ALICE, TOTEM) to string-theory and holography calculations and ML-driven classical dynamics. Each project consists of a notebook (`.ipynb`) and, for most projects, a companion **write-up** (`… Information.md`) describing the method and showing the resulting figures and tables.
+The projects range from analyses of real experimental data (LIGO, ATLAS, CMS, ALICE, TOTEM) to string-theory and holography calculations and ML-driven classical dynamics. Each project consists of a notebook (`.ipynb`) and, for most projects, a write up describing the method and showing the figures and tables.
 
 ## Table of Contents
 
